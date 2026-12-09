@@ -1,0 +1,24 @@
+/* linewalk nav: the site map as one line drawing. All lines black. */
+.lw-nav { margin: 30px 0 10px; }
+.lw-nav-figure { width: 100%; height: auto; display: block; overflow: visible; user-select: none; -webkit-user-select: none; }
+.lw-nav-figure .ink { fill: none; stroke: #1d1d1b; stroke-linecap: round; stroke-linejoin: round; }
+.lw-nav-figure .hit { fill: none; stroke: transparent; stroke-width: 14; }
+.lw-nav-figure circle.hit { fill: transparent; stroke: none; }
+.lw-nav-figure .lw-nav-link .ink { stroke-width: 1.1; }
+.lw-nav-figure .clearing { fill: var(--background-color, #fff); stroke: none; }
+.lw-nav-figure .arrive { fill: #1d1d1b; }
+.lw-nav-figure .lw-nav-page .ink { stroke-width: 2.2; }
+.lw-nav-figure .label { font-family: var(--mono-font-family, ui-monospace, monospace); font-size: 12px; text-anchor: middle;
+  fill: #1d1d1b; paint-order: stroke; stroke: var(--background-color, #fff); stroke-width: 4px; }
+.lw-nav-figure .credit { font-size: 10px; font-family: Georgia, serif; fill: #8a857a; }
+.lw-nav-figure .lw-nav-page.current .ink { stroke-width: 3.4; }
+.lw-nav-figure .lw-nav-page.current .label { font-weight: 700; }
+.lw-nav-figure a { cursor: pointer; outline: none; text-decoration: none; }
+.lw-nav-figure a:focus-visible .ink { stroke-width: 3.6; }
+.lw-nav-figure .lw-nav-link, .lw-nav-figure .lw-nav-page { transition: opacity .25s; }
+.lw-nav-figure.focus .lw-nav-link { opacity: .12; }
+.lw-nav-figure.focus .lw-nav-page { opacity: .45; }
+.lw-nav-figure.focus .hl { opacity: 1; }
+.lw-nav-figure.focus .lw-nav-link.hl .ink { stroke-width: 1.6; }
+.lw-nav-list { columns: 3 12em; font-size: .9rem; }
+@media (prefers-reduced-motion: reduce) { .lw-nav-figure .lw-nav-link, .lw-nav-figure .lw-nav-page { transition: none; } }

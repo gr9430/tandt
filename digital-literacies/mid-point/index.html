@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+<meta property="og:title" content="(un)done & still going">
+<meta property="og:author" content="Glenn S. Ritchey III">
+<meta property="og:description" content="A remix by Glenn S. Ritchey III of “(un)done” by Anastasia Salter (Taper #16)">
+<title>(un)doing & still going</title>
+</head>
+<!-- “(un)done” Copyright (C) 2026 Anastasia Salter
+
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved. This file is offered as-is,
+without any warranty.
+
+This is from Taper #16: For Good Measure, Spring 2026:
+
+https://taper.badquar.to/16/undone.html
+
+This is an expression of threads left “(un)done”-of work ungraded,
+classes untaught, and metrics that seem meaningless in a time of 
+crisis. 
+
+Like me, it doomscrolls on.
+
+Woven with code assistance from Claude Opus 4.5.
+
+-->
+
+<!-- “(un)done & still going” 
+Modifications Copyright (C) 2026 Glenn S. Ritchey III
+
+A remix of “(un)done” by Anastasia Salter (notice preserved above),
+made as a Week 7 Check-in for Digital Literacies, Fall 2026,
+taught by Dr. Joel Schneier.
+
+Changes from the original:
+- The ten-word lexicon of metrics is replaced by a lexicon of
+  roughly 208 words and phrases drawn from my own semester. The
+  word chosen at each collision is now picked from the full
+  length of that list.
+- Collision words are green (#44ff44) instead of red.
+- Each thread is now white or red, alternating by thread, instead
+  of a gradient of yellows.
+- The scroll ticks every 450ms instead of 99ms.
+- The navigation header is replaced with course and attribution
+  information.
+
+  Much like Dr. Salter's original, this is an expression of my own threads left (un)done.
+  Like (un)done, it keeps going...
+
+  Woven with code assistance from Claude Opus 5.5.
+
+My modifications are offered under the same terms as the original:
+copying and distribution, with or without modification, are
+permitted in any medium without royalty provided these notices are
+preserved. This file is offered as-is, without any warranty.
+
+-->
+<style>
+	body { margin:0 ; overflow:hidden }
+	a { color:#eee ; text-decoration:none }
+	header { margin:0 ; padding:0 ; background-color:#444 ; color:#bbb ;
+		position:relative ; z-index:1000 }
+	header > h1 { margin:0 ; font-size:12px ; font-family:sans-serif ;
+		border-bottom:1px #999 solid ; padding:5px 10px ; line-height:17px }
+</style>
+</head>
+<body>
+<header id="nav">
+	<h1>
+		Week 7 Check-in<br>
+        Digital Literacies, Fall 2026, Dr. Joel Schneier<br>
+        "(un)done & still going” (this iteration) by Glenn S. Ritchey III<br>
+        Built from <a href="https://taper.badquar.to/16/undone.html">(un)done</a> by <a href="https://www.anastasiasalter.net">Anastasia Salter</a>
+	</h1>
+</header>
+
+<pre id=p style="position:fixed;inset:0;margin:28px 0 0;background:#111;font:12px monospace;line-height:1.2"></pre>
+<script>
+R=[],X=[],V=[],M=Math,Q=M.random
+// One word or phrase per line (no spaces within a line)
+W=`
+stress
+anxiety
+grades
+job1:field-call$&check-$erver$-every-10-min
+job2:teach
+fail
+pass
+publish
+dont-publish
+gender-in-T&T
+digital-literacies
+dissertation-design
+move-to-the-new-place
+move-from-the-old-place
+dream
+nightmare
+set-up-ephemera-eternal
+set-up-art-exhibit
+attend-your-own-art-opening
+tear-down-art-exhibit
+perform
+perform-music
+perform-scholarship
+perform-teaching
+mask
+become-a-good-instructor
+become-a-good-researcher
+remember
+forget
+become-a-good-student
+become-marketable
+go-back-home
+stay-here
+leave-here
+leave-there
+listen
+ignore
+learn
+write
+compose
+ENC1101
+ENC1102
+do-work
+work-out
+find-sleep
+lose-sleep
+be-a-good-partner
+be-a-good-friend
+edit-johns-book
+edit-my-book
+grade-papers
+interact-meaningfully
+attend-therapy
+read-for-class
+read-for-research
+Social-Linguistics-and-Literacies
+Misogynoir-Transformed
+#HashtagActivism
+Data-Feminism
+Write-No-Matter-What
+accept
+reject
+save
+spend
+catch-up
+fall-behind
+balance
+spin-plates
+juggle
+tell-yourself-it-will-be-worth-it
+be-vulnerable
+close-yourself-off
+get-called-a-cool-professor
+stare-out-at-blank-stares
+try-and-respond-to-everyone
+worry-about-exams-lists
+worry-about-dissertation
+go-for-a-bike-ride
+play-darts
+play-the-mandolin
+play-the-banjo
+play-the-guitar
+research
+read
+pretend-you-read
+do-not-pretend-you-read
+do-not-pretend-you-did-not-read
+pretend-you-did-not-read
+miss-chicken-curry-over-rice
+do-not-miss-chicken-curry-over-rice
+miss-spicebags
+do-not-miss-spicebags
+procrastinate
+do-not-procrastinate
+cancel-that-meeting
+take-that-meeting
+show-love
+give-hugs
+shake-hands
+wave-from-a-distance
+cry
+don't-cry
+grind-teeth
+call-family
+call-friends
+smile
+grin
+frown
+accept-faults
+overcome-faults
+do-your-best
+do-your-worst
+rob-Peter
+pay-Paul
+rob-Paul
+pay-Peter
+make-a-poem
+avoid-work
+make-a-workshop-presentation
+or-dont
+be-hopeful
+be-supportive
+be-kind-to-yourself
+celebrate-small-wins
+be-an-imposter
+defeat-imposter-syndrome
+look-forward
+look-back
+look-further
+succumb-to-decision-fatigue
+overcome-decision-fatigue
+find-community
+go-it-alone
+posture
+plan-more-courses
+specialize
+meet-with-students
+meet-with-instructors
+meet-with-colleagues
+nap
+feel-shame-for-napping
+love-self-for-napping
+watch-tv
+do-not-watch-tv
+scroll
+do-not-scroll
+make-electronic-literature
+do-not-make-electronic-literature
+hesitate
+do-not-hesitate
+a-multidimensional-view-of-reading-and-writing
+dimensions-of-literacy
+the-old-and-the-new-in-digital-literacies
+the-history-of-reading-and-literacy
+twine
+do-not-twine
+critically-make
+uncritically-make
+critically-unmake
+uncritically-unmake
+hypertext
+wampum-as-hypertext
+literacy-crises
+the-literacy-myth
+the-history-of-literacy
+the-new-literacy-studies
+literate-activity
+scenes-of-writing
+mediated-authorship
+embodied-virtuality
+virtual-bodies
+flickering-signifiers
+multiliteracies
+drawing
+worlds
+competencies
+serious-play
+serious-times
+ponder-war
+ponder-genocide
+do-not-ponder-war
+do-not-ponder-genocide
+play
+do-not-play
+create
+do-not-create
+impassioned-learning
+remix
+do-not-remix
+conceptual
+non-conceptual
+material
+immaterial
+be-social
+do-not-be-social
+type
+do-not-type
+artifical-intelligence
+superficial-intelligence
+bullshit
+do-not-bullshit
+read-for-grad-school
+do-not-read-for-grad-school
+read-for-pelasure
+do-not-read-for-pleasure
+cook-a-meal
+eat-out
+read-the-code
+do-not-read-the-code
+`.trim().split(/\s+/)
+for(i=0;i<16;i++)X[i]=Q()*80,V[i]=(Q()-.5)*3
+function F(){
+w=~~(innerWidth/7.2),h=~~((innerHeight-28)/14.4),r=[],t=[],z=-1
+for(i=0;i<16;i++){o=X[i],X[i]+=V[i]
+X[i]<0|X[i]>=w?V[i]*=-1:0
+Q()<.07&&(V[i]+=(Q()-.5)*2)
+for(j=0;j<16;j++)i!=j&M.abs(X[i]-X[j])<2&&(V[i]+=Q()-.5)
+V[i]=M.max(-4,M.min(4,V[i])),x=~~X[i]
+x>=0&x<w&&(r[x]&&(z=x),r[x]=x>~~o?'\\':x<~~o?'/':'|',t[x]=i)}
+u=z>=0?W[~~(Q()*W.length)]:0,s=''
+for(i=0;i<w;i++)i==z?(s+=`<b style=color:#44ff44>${u}</b>`,i+=u.length-1):s+=r[i]?`<b style=color:${t[i]%2?'#fff':'#e00'}>${r[i]}</b>`:' '
+R.push(s),R.length>h&&R.shift(),p.innerHTML=R.join('\n')
+setTimeout(F,450)}
+F()
+</script>
+
+</body>
+</html>

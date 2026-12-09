@@ -1,0 +1,24 @@
+/* linewalk — scoped to figure.linewalk */
+figure.linewalk { margin: 30px 0; font-size: 0.95rem; }
+figure.linewalk .lw-prompt { display: flex; margin-top: 0.4rem; gap: 0.8rem; align-items: baseline; flex-wrap: wrap; margin-bottom: 0.4rem; }
+figure.linewalk .lw-text { width: 100%; box-sizing: border-box; font: inherit; padding: 0.5rem; }
+figure.linewalk .lw-row { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; margin-top: 0.5rem; font-size: 0.85rem; }
+figure.linewalk .lw-style { padding: 0.5rem 0.7rem; background: #f1eee6; border-radius: 4px; }
+figure.linewalk .lw-style input[type=range] { width: 90px; vertical-align: middle; }
+figure.linewalk .lw-tones { display: inline-flex; gap: 0.25rem; align-items: center; }
+figure.linewalk .lw-tones label { position: relative; }
+figure.linewalk .lw-tones input { position: absolute; opacity: 0; width: 18px; height: 18px; margin: 0; }
+figure.linewalk .lw-tones i { display: inline-block; width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; }
+figure.linewalk .lw-tones input:checked + i { border-color: #1d1d1b; }
+figure.linewalk .lw-tones input:focus-visible + i { outline: 2px solid #1d1d1b; outline-offset: 2px; }
+figure.linewalk .lw-figure { width: 100%; height: auto; display: block; margin-bottom: 1rem; border: 1px solid #e2ddd2; }
+figure.linewalk .lw-optin { margin-top: 0.8rem; font-size: 0.85rem; }
+figure.linewalk .lw-optin summary { cursor: pointer; }
+figure.linewalk .lw-optin input[type=text] { font: inherit; }
+figure.linewalk .lw-status textarea { width: 100%; }
+figure.linewalk .lw-credit { font-size: 0.8rem; color: #666; }
+figure.linewalk h3 { font-size: 0.85rem; font-weight: normal; text-transform: uppercase; letter-spacing: 0.06em; margin: 1.2rem 0 0.4rem; }
+figure.linewalk .lw-legend { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.3rem 1rem; font-size: 0.78rem; color: #555; }
+figure.linewalk .lw-legend > div { display: flex; gap: 0.5rem; align-items: flex-start; }
+figure.linewalk .lw-legend svg { flex: none; width: 30px; height: 30px; }
+@media (prefers-reduced-motion: reduce) { figure.linewalk * { transition: none !important; } }

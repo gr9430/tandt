@@ -771,6 +771,18 @@ img {
     margin-bottom: 1.2rem;
   }
 
+  /* Let long titles (e.g. course names) wrap instead of clipping */
+  .thermal-text {
+    white-space: normal;
+    animation: none;
+    width: auto;
+    opacity: 1;
+  }
+
+  .thermal-text::after {
+    display: none;
+  }
+
   /* Navigation button optimizations */
   .cv-navigation .animated-link {
     font-size: 1rem;

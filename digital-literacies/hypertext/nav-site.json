@@ -1,0 +1,236 @@
+{
+ "pages": [
+  {
+   "id": "index",
+   "href": "./",
+   "label": "Start",
+   "map": [
+    500,
+    90
+   ],
+   "emoji": "E107"
+  },
+  {
+   "id": "literacy-myth",
+   "href": "literacy-myth.html",
+   "label": "Literacy Myth",
+   "map": [
+    160,
+    90
+   ],
+   "emoji": "1F984"
+  },
+  {
+   "id": "revolution",
+   "href": "revolution.html",
+   "label": "Revolution?",
+   "map": [
+    330,
+    90
+   ],
+   "emoji": "2049"
+  },
+  {
+   "id": "two-literacies",
+   "href": "two-literacies.html",
+   "label": "Two Literacies",
+   "map": [
+    840,
+    90
+   ],
+   "emoji": "270C"
+  },
+  {
+   "id": "genealogy",
+   "href": "genealogy.html",
+   "label": "Genealogy",
+   "map": [
+    270,
+    260
+   ],
+   "emoji": "1F332"
+  },
+  {
+   "id": "genealogy-canon",
+   "href": "genealogy-canon.html",
+   "label": "Standard Story",
+   "map": [
+    100,
+    260
+   ],
+   "emoji": "1F4D5"
+  },
+  {
+   "id": "genealogy-risam",
+   "href": "genealogy-risam.html",
+   "label": "Who Gets Left Out",
+   "map": [
+    100,
+    430
+   ],
+   "emoji": "2753"
+  },
+  {
+   "id": "genealogy-before",
+   "href": "genealogy-before.html",
+   "label": "Before Hypertext",
+   "map": [
+    300,
+    520
+   ],
+   "emoji": "1F4D6"
+  },
+  {
+   "id": "everyday",
+   "href": "everyday.html",
+   "label": "Everyday",
+   "map": [
+    730,
+    260
+   ],
+   "emoji": "E248"
+  },
+  {
+   "id": "everyday-twine",
+   "href": "everyday-twine.html",
+   "label": "Twine",
+   "map": [
+    900,
+    250
+   ],
+   "emoji": "1FAA2"
+  },
+  {
+   "id": "everyday-feed",
+   "href": "everyday-feed.html",
+   "label": "The Feed",
+   "map": [
+    705,
+    465
+   ],
+   "emoji": "1F4F1"
+  },
+  {
+   "id": "everyday-coursework",
+   "href": "everyday-coursework.html",
+   "label": "Coursework",
+   "map": [
+    640,
+    640
+   ],
+   "emoji": "1F4DD"
+  }
+ ],
+ "links": [
+  {
+   "from": "index",
+   "to": "everyday-twine",
+   "text": "Twine"
+  },
+  {
+   "from": "index",
+   "to": "everyday",
+   "text": "social media"
+  },
+  {
+   "from": "index",
+   "to": "everyday-coursework",
+   "text": "course work"
+  },
+  {
+   "from": "literacy-myth",
+   "to": "revolution",
+   "text": "the mistake Moulthrop is warning against"
+  },
+  {
+   "from": "literacy-myth",
+   "to": "genealogy-before",
+   "text": "imitates the fixed page"
+  },
+  {
+   "from": "literacy-myth",
+   "to": "everyday-coursework",
+   "text": "the institution that hosts it"
+  },
+  {
+   "from": "revolution",
+   "to": "genealogy-canon",
+   "text": "hypertext is old"
+  },
+  {
+   "from": "revolution",
+   "to": "literacy-myth",
+   "text": "promise of liberation"
+  },
+  {
+   "from": "two-literacies",
+   "to": "everyday",
+   "text": "linked environment"
+  },
+  {
+   "from": "two-literacies",
+   "to": "genealogy",
+   "text": "nonlinear traditions like Wampum"
+  },
+  {
+   "from": "two-literacies",
+   "to": "index",
+   "text": "one of the places that question gets answered"
+  },
+  {
+   "from": "genealogy",
+   "to": "genealogy-canon",
+   "text": "standard genealogy"
+  },
+  {
+   "from": "genealogy",
+   "to": "genealogy-before",
+   "text": "Wampum"
+  },
+  {
+   "from": "genealogy-canon",
+   "to": "genealogy",
+   "text": "Genealogy"
+  },
+  {
+   "from": "genealogy-risam",
+   "to": "genealogy",
+   "text": "Genealogy"
+  },
+  {
+   "from": "genealogy-before",
+   "to": "genealogy",
+   "text": "Genealogy"
+  },
+  {
+   "from": "genealogy-before",
+   "to": "literacy-myth",
+   "text": "This is why"
+  },
+  {
+   "from": "genealogy-before",
+   "to": "everyday",
+   "text": "in the everyday"
+  },
+  {
+   "from": "genealogy-before",
+   "to": "two-literacies",
+   "text": "secondary literacy"
+  },
+  {
+   "from": "everyday-twine",
+   "to": "everyday",
+   "text": "Everyday"
+  },
+  {
+   "from": "everyday-feed",
+   "to": "everyday",
+   "text": "Everyday"
+  },
+  {
+   "from": "everyday-coursework",
+   "to": "everyday",
+   "text": "Everyday"
+  }
+ ]
+}

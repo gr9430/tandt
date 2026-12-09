@@ -1,0 +1,18 @@
+{
+  "_about": "The site map. Edit labels, positions (map: x 0-1000, y 0-720) and emoji (OpenMoji codes, drawn as line art), then run: python3 -I build_map.py --dry-run, then python3 -I build_map.py. Links are read from the pages' own text; they are not listed here.",
+  "pages": [
+    {"id": "index", "href": "./", "label": "Start", "map": [500, 90], "emoji": "E107", "emojiName": "page move"},
+    {"id": "literacy-myth", "href": "literacy-myth.html", "label": "Literacy Myth", "map": [160, 90], "emoji": "1F984", "emojiName": "unicorn"},
+    {"id": "revolution", "href": "revolution.html", "label": "Revolution?", "map": [330, 90], "emoji": "2049", "emojiName": "exclamation question mark"},
+    {"id": "two-literacies", "href": "two-literacies.html", "label": "Two Literacies", "map": [840, 90], "emoji": "270C", "emojiName": "victory hand"},
+    {"id": "genealogy", "href": "genealogy.html", "label": "Genealogy", "map": [270, 260], "emoji": "1F332", "emojiName": "evergreen tree"},
+    {"id": "genealogy-canon", "href": "genealogy-canon.html", "label": "Standard Story", "map": [100, 260], "emoji": "1F4D5", "emojiName": "closed book"},
+    {"id": "genealogy-risam", "href": "genealogy-risam.html", "label": "Who Gets Left Out", "map": [100, 430], "emoji": "2753", "emojiName": "question mark"},
+    {"id": "genealogy-before", "href": "genealogy-before.html", "label": "Before Hypertext", "map": [300, 520], "emoji": "1F4D6", "emojiName": "open book"},
+    {"id": "everyday", "href": "everyday.html", "label": "Everyday", "map": [730, 260], "emoji": "E248", "emojiName": "chats"},
+    {"id": "everyday-twine", "href": "everyday-twine.html", "label": "Twine", "map": [900, 250], "emoji": "1FAA2", "emojiName": "knot"},
+    {"id": "everyday-feed", "href": "everyday-feed.html", "label": "The Feed", "map": [705, 465], "emoji": "1F4F1", "emojiName": "mobile phone"},
+    {"id": "everyday-coursework", "href": "everyday-coursework.html", "label": "Coursework", "map": [640, 640], "emoji": "1F4DD", "emojiName": "memo"}
+  ],
+  "retired": ["everyday-instagram.html", "everyday-tiktok.html", "genealogy-wampum.html", "genealogy-talmud.html", "genealogy-iching.html", "hypotext.html"]
+}

@@ -1,0 +1,28 @@
+{
+  "_draft": true,
+  "overrides": {
+    "digital": "🖐",
+    "digit": "🖐",
+    "finger": "🖐",
+    "memory": "🌀",
+    "remember": "🌀",
+    "margin": "📄",
+    "recipe": "📝",
+    "hymnal": "🎼"
+  },
+  "blocked": {
+    "keep": [
+      "💯"
+    ],
+    "kept": [
+      "💯"
+    ],
+    "long": [
+      "🪘"
+    ]
+  },
+  "neverAuto": [
+    "🖕",
+    "🥺"
+  ]
+}
