@@ -5,8 +5,8 @@ nav.json is the single source for the pages: label, place on the map, emoji. The
 the pages themselves: every <a> in a page's text that points to another page of the site (the map and
 trail blocks are skipped). Both go into nav-site.json, which linewalk/src/nav.js draws in the browser.
 
-The map: each page gets it at the end of its text, between <!-- MAP START --> and <!-- MAP END -->, with
-that page marked as the current page. Inside the map is a plain list of the pages, which shows if the
+The map: each page gets it above its first heading (and above the trail), between <!-- MAP START --> and
+<!-- MAP END -->, with that page marked as the current page. Inside the map is a plain list of the pages, which shows if the
 drawing can't load. index.html's map replaces its old figure the first time; its caption keeps its other
 sentences. The old map script (hypertext-map.js) is unlinked from every page.
 
@@ -143,10 +143,10 @@ def map_block(pages, current, caption):
         here = ' aria-current="page"' if p["id"] == current else ""
         items.append(f'    <li><a href="{p["href"]}"{here}>{html.escape(p["label"])}</a></li>')
     data_current = f' data-current="{current}"' if current else ""
-    return (f'{START}\n<figure class="map-figure page-map">\n'
+    return (f'{START}\n<a class="skip-link" href="#page-text">Skip the map</a>\n<figure class="map-figure page-map">\n'
             f'  <div class="lw-nav"{data_current} data-site="nav-site.json" data-data="linewalk/data">\n'
             f'   <ul class="lw-nav-list">\n' + "\n".join(items) + "\n   </ul>\n  </div>\n"
-            f'  <figcaption>{caption}</figcaption>\n</figure>\n{END}\n')
+            f'  <figcaption>{caption}</figcaption>\n</figure>\n<div id="page-text" tabindex="-1"></div>\n{END}\n')
 
 
 def update(text, name, pages, page, trail):
@@ -158,17 +158,10 @@ def update(text, name, pages, page, trail):
         cap = re.search(r"<figcaption>(.*?)</figcaption>", old.group(0), re.S).group(1)
         caption = OLD_CAPTION_SENTENCE.sub(DESCRIBE + " ", cap).strip()
         text = text.replace(old.group(0), map_block(pages, current, caption), 1)
-    else:
-        caption = (f"You are here: {html.escape(label)}. " if label else "") + DESCRIBE
-        if name == "index.html":
-            caption = re.search(re.escape(START) + r".*?<figcaption>(.*?)</figcaption>", text, re.S).group(1)
-        new = map_block(pages, current, caption)
-        if START in text:
-            text = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", lambda m: new, text, count=1, flags=re.S)
-        elif "</div>\n</main>" in text:
-            text = text.replace("</div>\n</main>", new + "</div>\n</main>", 1)
-        else:
-            sys.exit(f"{name}: nowhere to put the map; nothing written")
+    caption = (f"You are here: {html.escape(label)}. " if label else "") + DESCRIBE
+    if name == "index.html":
+        caption = re.search(re.escape(START) + r".*?<figcaption>(.*?)</figcaption>", text, re.S).group(1)
+    # the trail sits just before the first heading
     if trail is not None:
         if TSTART in text:
             text = re.sub(re.escape(TSTART) + r".*?" + re.escape(TEND) + r"\n?", lambda m: trail, text, count=1, flags=re.S)
@@ -178,6 +171,12 @@ def update(text, name, pages, page, trail):
             sys.exit(f"{name}: no <h2> to put the trail before; nothing written")
         if TRAIL_SCRIPT not in text:
             text = text.replace("</body>", TRAIL_SCRIPT + "</body>", 1)
+    # the map sits above the first heading (and above the trail), wherever it was before
+    text = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", text, count=1, flags=re.S)
+    above = TSTART if TSTART in text else "<h2>"
+    if above not in text:
+        sys.exit(f"{name}: no heading to put the map above; nothing written")
+    text = text.replace(above, map_block(pages, current, caption) + above, 1)
     text = text.replace(OLD_SCRIPT, "")
     if CSS.strip() not in text:
         if CSS_AFTER not in text:

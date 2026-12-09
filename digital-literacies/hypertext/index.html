@@ -6,6 +6,7 @@
   <title>Hypertext - Glenn S. Ritchey III</title>
   <link rel="stylesheet" href="../../main.css">
   <link rel="stylesheet" href="hypertext.css">
+  <link rel="stylesheet" href="linewalk/src/linewalk.css">
   <link rel="stylesheet" href="linewalk/src/nav.css">
 </head>
 <body class="branch-main">
@@ -25,18 +26,12 @@
 <div class="wrapper node">
 <!-- SOURCES: Definition paragraph (from the essay&#x27;s opening). -->
 <p class="branch"></p>
-<!-- TRAIL START -->
-<aside class="trail" aria-label="How you got here">
-  <blockquote class="trail-from" data-from="two-literacies" data-text="one of the places that question gets answered" hidden>
-    <p class="trail-source">&#8617; from <a href="two-literacies.html">Two Literacies</a></p>
-    <p>Literacy is <a class="trail-clicked" href="two-literacies.html">one of the places that question gets answered</a>.</p>
-  </blockquote>
-</aside>
-<!-- TRAIL END -->
 <h2>Hypertext</h2>
 <p class="definition">Hypertext is writing composed as a network of linked nodes, in which the reader’s movement along the links helps produce the text. Much like Deleuze and Guattari's idea of <a href="https://plato.stanford.edu/entries/deleuze/#ThouPlat" target="blank">rhizomes</a>, hypertext stands to unwind hierarchy in that every textual link may have a place and interactivity where readerly autonomy and meaning is negotiated.</p>
 <p>Whether it be <a href="everyday-twine.html" title="Twine">Twine</a>, <a href="everyday.html" title="Everyday Hypertext">social media</a>, <a href="everyday-coursework.html" title="Coursework">course work</a>, or other ways we navigate the internet, plenty of folks have encountered hypertext in their day-to-day.</p>
+<p class="reading-note">This site is exploratory and operates in the tradition of hypertext navigation. Users should recognize that the start and end do not necessarily mean they operate in the way we might view a novel or a map. Meandering is encouraged.</p>
 <!-- MAP START -->
+<a class="skip-link" href="#page-text">Skip the map</a>
 <figure class="map-figure page-map">
   <div class="lw-nav" data-current="index" data-site="nav-site.json" data-data="linewalk/data">
    <ul class="lw-nav-list">
@@ -52,11 +47,32 @@
     <li><a href="everyday-twine.html">Twine</a></li>
     <li><a href="everyday-feed.html">The Feed</a></li>
     <li><a href="everyday-coursework.html">Coursework</a></li>
+    <li><a href="re-recognizing.html">Re-recognizing</a></li>
    </ul>
   </div>
   <figcaption>Each knot is a page of this site, each line a link written into its text, walked from the link&rsquo;s own words. Click a page to go there. After <a href="https://commons.wikimedia.org/wiki/File:Sistema_hipertextual.jpg">&ldquo;Sistema hipertextual&rdquo;</a> (Robert Cailliau, 1992), Wikimedia Commons, CC BY-SA 3.0.</figcaption>
 </figure>
+<div id="page-text" tabindex="-1"></div>
 <!-- MAP END -->
+<!-- TRAIL START -->
+<aside class="trail" aria-label="How you got here">
+  <blockquote class="trail-from" data-from="re-recognizing" data-text="Hypertext" hidden>
+    <p class="trail-source">&#8617; from <a href="re-recognizing.html">Re-recognizing</a></p>
+    <p><a class="trail-clicked" href="re-recognizing.html">Hypertext</a> is a way of recognizing how the exhaustion of connection and information reveals our literacies beyond the screen and page.</p>
+  </blockquote>
+</aside>
+<!-- TRAIL END -->
+<h3 id="related-key-words">Related key words</h3>
+<ul class="keywords">
+  <li><strong class="keyword"><a href="https://erw85.github.io/litmyth/" title="Key word: Literacy Myth">Literacy Myth</a></strong></li>
+  <li><strong class="keyword"><a href="https://new.express.adobe.com/webpage/tGswaQC3H1xZg" title="Key word: Literate Activity">Literate Activity</a></strong></li>
+  <li><strong class="keyword"><a href="https://tamaraw-11v713.my.canva.site/" title="Key word: Intertextuality">Intertextuality</a></strong></li>
+  <li><strong class="keyword"><a href="https://sites.google.com/view/embodiment-enc6428/" title="Key word: Embodiment">Embodiment</a></strong></li>
+  <li><strong class="keyword"><a href="https://new.express.adobe.com/webpage/Ck9ohRnJpKt1e" title="Key word: Virtuality">Virtuality</a></strong></li>
+  <li><strong class="keyword"><a href="https://hannahbenton1112.wixsite.com/keywordsproject3" title="Key word: New Literacy Studies">New Literacy Studies</a></strong></li>
+</ul>
+<h3 class="lw-heading" id="take-a-line">Take a line for a walk</h3>
+<figure class="linewalk" data-page="index" data-config="linewalk-config" data-data="linewalk/data" data-passage=".node > p:not(.branch)"></figure>
 </div>
 </main>
 <footer class="site-footer">
@@ -67,5 +83,6 @@
 </footer>
 <script type="module">import { mountNav } from "./linewalk/src/nav.js"; document.querySelectorAll(".lw-nav").forEach(mountNav);</script>
 <script src="trail.js" defer></script>
+<script type="module">import { mount } from "./linewalk/src/linewalk.js"; document.querySelectorAll("figure.linewalk").forEach(mount);</script>
 </body>
 </html>

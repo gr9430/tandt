@@ -6,6 +6,7 @@
   <title>The Feed &middot; Hypertext - Glenn S. Ritchey III</title>
   <link rel="stylesheet" href="../../main.css">
   <link rel="stylesheet" href="hypertext.css">
+  <link rel="stylesheet" href="linewalk/src/linewalk.css">
   <link rel="stylesheet" href="linewalk/src/nav.css">
 </head>
 <body class="branch-everyday">
@@ -25,11 +26,8 @@
 <div class="wrapper node">
 <!-- SOURCES: Navigating Instagram: profiles, tags, stories, the grid. Navigating TikTok: the For You feed, stitches, duets, sounds. -->
 <p class="branch"><a href="everyday.html">Everyday</a></p>
-<!-- TRAIL START -->
-<!-- TRAIL END -->
-<h2>The Feed</h2>
-<p>Much of today’s reading, however, happens in algorithmic feeds, where the next node is chosen by a platform rather than the reader. Myspace, which let users view and break its HTML and CSS, opened the hypotext and taught a generation to write the web. Feeds and locked-down devices such as school Chromebooks close it, presenting the path as no one’s choice at all. This is the reversal Moulthrop feared: participatory media such as radio and television, pushed to their limits, reversed in a way that was “reactionary, not radical” (14), and hypertext at commercial scale has followed.</p>
 <!-- MAP START -->
+<a class="skip-link" href="#page-text">Skip the map</a>
 <figure class="map-figure page-map">
   <div class="lw-nav" data-current="everyday-feed" data-site="nav-site.json" data-data="linewalk/data">
    <ul class="lw-nav-list">
@@ -45,11 +43,21 @@
     <li><a href="everyday-twine.html">Twine</a></li>
     <li><a href="everyday-feed.html" aria-current="page">The Feed</a></li>
     <li><a href="everyday-coursework.html">Coursework</a></li>
+    <li><a href="re-recognizing.html">Re-recognizing</a></li>
    </ul>
   </div>
   <figcaption>You are here: The Feed. Each knot is a page of this site, each line a link written into its text, walked from the link&rsquo;s own words. Click a page to go there.</figcaption>
 </figure>
+<div id="page-text" tabindex="-1"></div>
 <!-- MAP END -->
+<!-- TRAIL START -->
+<!-- TRAIL END -->
+<h2>The Feed</h2>
+<p>Much of today’s reading, however, happens in algorithmic feeds, where the next node is chosen by a platform rather than the reader. Scrolling through a feed is more algorithmically oriented and broken up with advertisements, or influencers who are also advertising. A lot of the material feels like one scrolls and clicks without intention, but when we click through user profiles and <a href="https://en.wikipedia.org/wiki/Hashtag">hashtags</a> we are enacting hypertext literacies.</p>
+<p><a href="https://en.wikipedia.org/wiki/Myspace">Myspace</a>, which let users view and break its HTML and CSS, opened the hypotext and taught a generation to write the web. I would have been as young as 13 years old when I started doing this. We would copy templates, talk with friends, look up “how to” (on mid-00s internet) and just do our best to get it right. We would change the background, borders, fonts, insert <a href="https://en.wikipedia.org/wiki/Iframe">iframes</a> for favorite songs or videos. A lot of that is lost with the gentrification of digital writing spaces vis-a-vis apps and restricted OS as seen in <a href="everyday-coursework.html" title="Coursework">chromebook and tablets</a>.</p>
+<p>Feeds and locked-down devices such as school Chromebooks close it, presenting the path as no one’s choice at all. This is the reversal Moulthrop feared: participatory media such as radio and television, pushed to their limits, reversed in a way that was “reactionary, not radical” (14), and hypertext at commercial scale has followed.</p>
+<h3 class="lw-heading" id="take-a-line">Take a line for a walk</h3>
+<figure class="linewalk" data-page="everyday-feed" data-config="linewalk-config" data-data="linewalk/data" data-passage=".node > p:not(.branch)"></figure>
 </div>
 </main>
 <footer class="site-footer">
@@ -60,5 +68,6 @@
 </footer>
 <script type="module">import { mountNav } from "./linewalk/src/nav.js"; document.querySelectorAll(".lw-nav").forEach(mountNav);</script>
 <script src="trail.js" defer></script>
+<script type="module">import { mount } from "./linewalk/src/linewalk.js"; document.querySelectorAll("figure.linewalk").forEach(mount);</script>
 </body>
 </html>

@@ -72,7 +72,7 @@ export async function mount(figure) {
       r.addEventListener("change", () => { state.style.tone = i; draw(); });
       return h("label", { title: name }, r, h("i", { style: `background:${colour}` }));
     }));
-  const svg = svgEl("svg", { class: "lw-figure", role: "img", "aria-describedby": `${id}-yours`, xmlns: "http://www.w3.org/2000/svg" });
+  const svg = svgEl("svg", { class: "lw-figure", role: "img", "aria-label": "Line drawing of this page’s passage and your response, walked as one line", "aria-describedby": `${id}-yours`, xmlns: "http://www.w3.org/2000/svg" });
   const yours = h("div", { class: "lw-legend", id: `${id}-yours` });
   const theirs = h("div", { class: "lw-legend" });
 

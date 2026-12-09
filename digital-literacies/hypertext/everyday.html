@@ -6,6 +6,7 @@
   <title>Everyday Hypertext &middot; Hypertext - Glenn S. Ritchey III</title>
   <link rel="stylesheet" href="../../main.css">
   <link rel="stylesheet" href="hypertext.css">
+  <link rel="stylesheet" href="linewalk/src/linewalk.css">
   <link rel="stylesheet" href="linewalk/src/nav.css">
 </head>
 <body class="branch-everyday">
@@ -25,6 +26,30 @@
 <div class="wrapper node">
 <!-- SOURCES: Hub: hypertext as daily practice, not historical curiosity. -->
 <p class="branch"></p>
+<!-- MAP START -->
+<a class="skip-link" href="#page-text">Skip the map</a>
+<figure class="map-figure page-map">
+  <div class="lw-nav" data-current="everyday" data-site="nav-site.json" data-data="linewalk/data">
+   <ul class="lw-nav-list">
+    <li><a href="./">Start</a></li>
+    <li><a href="literacy-myth.html">Literacy Myth</a></li>
+    <li><a href="revolution.html">Revolution?</a></li>
+    <li><a href="two-literacies.html">Two Literacies</a></li>
+    <li><a href="genealogy.html">Genealogy</a></li>
+    <li><a href="genealogy-canon.html">Standard Story</a></li>
+    <li><a href="genealogy-risam.html">Who Gets Left Out</a></li>
+    <li><a href="genealogy-before.html">Before Hypertext</a></li>
+    <li><a href="everyday.html" aria-current="page">Everyday</a></li>
+    <li><a href="everyday-twine.html">Twine</a></li>
+    <li><a href="everyday-feed.html">The Feed</a></li>
+    <li><a href="everyday-coursework.html">Coursework</a></li>
+    <li><a href="re-recognizing.html">Re-recognizing</a></li>
+   </ul>
+  </div>
+  <figcaption>You are here: Everyday. Each knot is a page of this site, each line a link written into its text, walked from the link&rsquo;s own words. Click a page to go there.</figcaption>
+</figure>
+<div id="page-text" tabindex="-1"></div>
+<!-- MAP END -->
 <!-- TRAIL START -->
 <aside class="trail" aria-label="How you got here">
   <blockquote class="trail-from" data-from="index" data-text="social media" hidden>
@@ -42,28 +67,10 @@
 </aside>
 <!-- TRAIL END -->
 <h2>Everyday Hypertext</h2>
-<p>Seth Giddings locates digital media in the everyday, where the limits and power relations of technology are “reinforced or opened up” (51).</p>
-<!-- MAP START -->
-<figure class="map-figure page-map">
-  <div class="lw-nav" data-current="everyday" data-site="nav-site.json" data-data="linewalk/data">
-   <ul class="lw-nav-list">
-    <li><a href="./">Start</a></li>
-    <li><a href="literacy-myth.html">Literacy Myth</a></li>
-    <li><a href="revolution.html">Revolution?</a></li>
-    <li><a href="two-literacies.html">Two Literacies</a></li>
-    <li><a href="genealogy.html">Genealogy</a></li>
-    <li><a href="genealogy-canon.html">Standard Story</a></li>
-    <li><a href="genealogy-risam.html">Who Gets Left Out</a></li>
-    <li><a href="genealogy-before.html">Before Hypertext</a></li>
-    <li><a href="everyday.html" aria-current="page">Everyday</a></li>
-    <li><a href="everyday-twine.html">Twine</a></li>
-    <li><a href="everyday-feed.html">The Feed</a></li>
-    <li><a href="everyday-coursework.html">Coursework</a></li>
-   </ul>
-  </div>
-  <figcaption>You are here: Everyday. Each knot is a page of this site, each line a link written into its text, walked from the link&rsquo;s own words. Click a page to go there.</figcaption>
-</figure>
-<!-- MAP END -->
+<p>Giddings locates play in the everyday, which he describes as “the site in which the popular instrumental and ludic uses of digital media are negotiated, played out and invented, and it is in the realm of the everyday that spatio-temporal limits, restrictions and power relationships are reinforced or opened up through technologies” (51). This connects closely to <strong class="keyword"><a href="https://new.express.adobe.com/webpage/tGswaQC3H1xZg" title="Key word: Literate Activity">Prior’s literate event</a></strong>, which Prior describes as a communal activity “weaving people, practices, and institutions.” Both refuse to treat the activity as a skill held inside one person. Instead, play and literacy happen in the ongoing negotiation between people, media, and the institutions that set limits on them.</p>
+<p>Marsh et al. offer a clear case of the two overlapping. Amy plays with her plastic <a href="https://en.wikipedia.org/wiki/PAW_Patrol">Paw Patrol</a> toys while the app runs beside her, barely touched, functioning more as a soundtrack than the center of play. Jade’s mum can’t trace which parts of her daughter’s play came from the tablet, the DS, or the TV (877). This is digital media being negotiated and invented in the everyday, exactly as Giddings describes, and it’s also a literate event, with the child reading, remixing, and narrating across media in the way Wohlwend describes participatory literacies, where users are “simultaneously readers, writers, photographers, video producers, and technology users” (483).</p>
+<h3 class="lw-heading" id="take-a-line">Take a line for a walk</h3>
+<figure class="linewalk" data-page="everyday" data-config="linewalk-config" data-data="linewalk/data" data-passage=".node > p:not(.branch)"></figure>
 </div>
 </main>
 <footer class="site-footer">
@@ -74,5 +81,6 @@
 </footer>
 <script type="module">import { mountNav } from "./linewalk/src/nav.js"; document.querySelectorAll(".lw-nav").forEach(mountNav);</script>
 <script src="trail.js" defer></script>
+<script type="module">import { mount } from "./linewalk/src/linewalk.js"; document.querySelectorAll("figure.linewalk").forEach(mount);</script>
 </body>
 </html>

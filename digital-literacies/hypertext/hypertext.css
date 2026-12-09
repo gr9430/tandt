@@ -64,7 +64,7 @@
 .hypertext-map .page.active .frame { stroke-width: 3; }
 .hypertext-map a, .hypertext-map a:hover { text-decoration: none; }
 /* current page ("you are here"), marked by build_map.py */
-.page-map { margin-top: 50px; }
+.page-map { margin: 0 0 30px; }
 .hypertext-map .here-ring { fill: none; stroke: var(--brand-color); stroke-width: 2; }
 .hypertext-map .page.current .frame { stroke-width: 3; }
 .hypertext-map .page.current .page-label { fill: var(--brand-color); font-weight: 700; }
@@ -75,3 +75,10 @@
 .trail-from p { margin: 0 0 4px; }
 .trail-from .trail-source { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--grey-color); }
 .trail-from .trail-clicked { font-weight: 600; }
+
+/* --- key word links (other students' key word pages) and skip link --- */
+.node strong.keyword a, .keywords strong.keyword a { font-weight: 800; }
+.keywords { margin-bottom: 30px; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { position: static; display: inline-block; margin-bottom: 10px; padding: 4px 8px;
+  background: var(--background-color); outline: 2px solid var(--brand-color); }

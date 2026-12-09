@@ -119,6 +119,16 @@
     640
    ],
    "emoji": "1F4DD"
+  },
+  {
+   "id": "re-recognizing",
+   "href": "re-recognizing.html",
+   "label": "Re-recognizing",
+   "map": [
+    870,
+    630
+   ],
+   "emoji": ""
   }
  ],
  "links": [
@@ -174,7 +184,7 @@
   },
   {
    "from": "two-literacies",
-   "to": "index",
+   "to": "re-recognizing",
    "text": "one of the places that question gets answered"
   },
   {
@@ -228,9 +238,24 @@
    "text": "Everyday"
   },
   {
+   "from": "everyday-feed",
+   "to": "everyday-coursework",
+   "text": "chromebook and tablets"
+  },
+  {
    "from": "everyday-coursework",
    "to": "everyday",
    "text": "Everyday"
+  },
+  {
+   "from": "re-recognizing",
+   "to": "genealogy-before",
+   "text": "culturally specific elements"
+  },
+  {
+   "from": "re-recognizing",
+   "to": "index",
+   "text": "Hypertext"
   }
  ]
 }

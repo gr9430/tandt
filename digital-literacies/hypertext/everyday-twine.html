@@ -6,6 +6,7 @@
   <title>Twine &middot; Hypertext - Glenn S. Ritchey III</title>
   <link rel="stylesheet" href="../../main.css">
   <link rel="stylesheet" href="hypertext.css">
+  <link rel="stylesheet" href="linewalk/src/linewalk.css">
   <link rel="stylesheet" href="linewalk/src/nav.css">
 </head>
 <body class="branch-everyday">
@@ -25,17 +26,8 @@
 <div class="wrapper node">
 <!-- SOURCES: Twine: authoring and playing link-based stories. -->
 <p class="branch"><a href="everyday.html">Everyday</a></p>
-<!-- TRAIL START -->
-<aside class="trail" aria-label="How you got here">
-  <blockquote class="trail-from" data-from="index" data-text="Twine" hidden>
-    <p class="trail-source">&#8617; from <a href="./">Start</a></p>
-    <p>Whether it be <a class="trail-clicked" href="./">Twine</a>, <a href="everyday.html" title="Everyday Hypertext">social media</a>, <a href="everyday-coursework.html" title="Coursework">course work</a>, or other ways we navigate the internet, plenty of folks have encountered hypertext in their day-to-day.</p>
-  </blockquote>
-</aside>
-<!-- TRAIL END -->
-<h2>Twine</h2>
-<p>The second is creative: writing hypertext ourselves, in tools such as Twine or plain HTML, so that the link is experienced as an authorial decision rather than a neutral feature of the interface—and so that nonlinear traditions like Wampum are read as the ancestors of that practice rather than its exceptions.</p>
 <!-- MAP START -->
+<a class="skip-link" href="#page-text">Skip the map</a>
 <figure class="map-figure page-map">
   <div class="lw-nav" data-current="everyday-twine" data-site="nav-site.json" data-data="linewalk/data">
    <ul class="lw-nav-list">
@@ -51,11 +43,25 @@
     <li><a href="everyday-twine.html" aria-current="page">Twine</a></li>
     <li><a href="everyday-feed.html">The Feed</a></li>
     <li><a href="everyday-coursework.html">Coursework</a></li>
+    <li><a href="re-recognizing.html">Re-recognizing</a></li>
    </ul>
   </div>
   <figcaption>You are here: Twine. Each knot is a page of this site, each line a link written into its text, walked from the link&rsquo;s own words. Click a page to go there.</figcaption>
 </figure>
+<div id="page-text" tabindex="-1"></div>
 <!-- MAP END -->
+<!-- TRAIL START -->
+<aside class="trail" aria-label="How you got here">
+  <blockquote class="trail-from" data-from="index" data-text="Twine" hidden>
+    <p class="trail-source">&#8617; from <a href="./">Start</a></p>
+    <p>Whether it be <a class="trail-clicked" href="./">Twine</a>, <a href="everyday.html" title="Everyday Hypertext">social media</a>, <a href="everyday-coursework.html" title="Coursework">course work</a>, or other ways we navigate the internet, plenty of folks have encountered hypertext in their day-to-day.</p>
+  </blockquote>
+</aside>
+<!-- TRAIL END -->
+<h2>Twine</h2>
+<p>The second is creative: writing hypertext ourselves, in tools such as <a href="https://en.wikipedia.org/wiki/Twine_(software)">Twine</a> or plain HTML, so that the link is experienced as an authorial decision rather than a neutral feature of the interface—and so that nonlinear traditions like Wampum are read as the ancestors of that practice rather than its exceptions. With hypertexts, there is more room for playfulness: see my work in <a href="https://glennritchey.net/lamos/">Like a Mountain of Sleep</a>.</p>
+<h3 class="lw-heading" id="take-a-line">Take a line for a walk</h3>
+<figure class="linewalk" data-page="everyday-twine" data-config="linewalk-config" data-data="linewalk/data" data-passage=".node > p:not(.branch)"></figure>
 </div>
 </main>
 <footer class="site-footer">
@@ -66,5 +72,6 @@
 </footer>
 <script type="module">import { mountNav } from "./linewalk/src/nav.js"; document.querySelectorAll(".lw-nav").forEach(mountNav);</script>
 <script src="trail.js" defer></script>
+<script type="module">import { mount } from "./linewalk/src/linewalk.js"; document.querySelectorAll("figure.linewalk").forEach(mount);</script>
 </body>
 </html>

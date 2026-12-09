@@ -12,7 +12,8 @@
     {"id": "everyday", "href": "everyday.html", "label": "Everyday", "map": [730, 260], "emoji": "E248", "emojiName": "chats"},
     {"id": "everyday-twine", "href": "everyday-twine.html", "label": "Twine", "map": [900, 250], "emoji": "1FAA2", "emojiName": "knot"},
     {"id": "everyday-feed", "href": "everyday-feed.html", "label": "The Feed", "map": [705, 465], "emoji": "1F4F1", "emojiName": "mobile phone"},
-    {"id": "everyday-coursework", "href": "everyday-coursework.html", "label": "Coursework", "map": [640, 640], "emoji": "1F4DD", "emojiName": "memo"}
+    {"id": "everyday-coursework", "href": "everyday-coursework.html", "label": "Coursework", "map": [640, 640], "emoji": "1F4DD", "emojiName": "memo"},
+    {"id": "re-recognizing", "href": "re-recognizing.html", "label": "Re-recognizing", "map": [870, 630], "emoji": "", "emojiName": "none yet"}
   ],
   "retired": ["everyday-instagram.html", "everyday-tiktok.html", "genealogy-wampum.html", "genealogy-talmud.html", "genealogy-iching.html", "hypotext.html"]
 }

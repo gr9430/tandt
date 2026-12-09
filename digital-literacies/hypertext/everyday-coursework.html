@@ -6,6 +6,7 @@
   <title>Coursework &middot; Hypertext - Glenn S. Ritchey III</title>
   <link rel="stylesheet" href="../../main.css">
   <link rel="stylesheet" href="hypertext.css">
+  <link rel="stylesheet" href="linewalk/src/linewalk.css">
   <link rel="stylesheet" href="linewalk/src/nav.css">
 </head>
 <body class="branch-everyday">
@@ -25,21 +26,8 @@
 <div class="wrapper node">
 <!-- SOURCES: Navigating coursework: the LMS, modules, linked readings. -->
 <p class="branch"><a href="everyday.html">Everyday</a></p>
-<!-- TRAIL START -->
-<aside class="trail" aria-label="How you got here">
-  <blockquote class="trail-from" data-from="index" data-text="course work" hidden>
-    <p class="trail-source">&#8617; from <a href="./">Start</a></p>
-    <p>Whether it be <a href="everyday-twine.html" title="Twine">Twine</a>, <a href="everyday.html" title="Everyday Hypertext">social media</a>, <a class="trail-clicked" href="./">course work</a>, or other ways we navigate the internet, plenty of folks have encountered hypertext in their day-to-day.</p>
-  </blockquote>
-  <blockquote class="trail-from" data-from="literacy-myth" data-text="the institution that hosts it" hidden>
-    <p class="trail-source">&#8617; from <a href="literacy-myth.html">Literacy Myth</a></p>
-    <p>What hypertext does depends on the practice and <a class="trail-clicked" href="literacy-myth.html">the institution that hosts it</a>.</p>
-  </blockquote>
-</aside>
-<!-- TRAIL END -->
-<h2>Coursework</h2>
-<p>What hypertext does depends on the practice and the institution that hosts it. Feeds and locked-down devices such as school Chromebooks close it, presenting the path as no one’s choice at all.</p>
 <!-- MAP START -->
+<a class="skip-link" href="#page-text">Skip the map</a>
 <figure class="map-figure page-map">
   <div class="lw-nav" data-current="everyday-coursework" data-site="nav-site.json" data-data="linewalk/data">
    <ul class="lw-nav-list">
@@ -55,11 +43,35 @@
     <li><a href="everyday-twine.html">Twine</a></li>
     <li><a href="everyday-feed.html">The Feed</a></li>
     <li><a href="everyday-coursework.html" aria-current="page">Coursework</a></li>
+    <li><a href="re-recognizing.html">Re-recognizing</a></li>
    </ul>
   </div>
   <figcaption>You are here: Coursework. Each knot is a page of this site, each line a link written into its text, walked from the link&rsquo;s own words. Click a page to go there.</figcaption>
 </figure>
+<div id="page-text" tabindex="-1"></div>
 <!-- MAP END -->
+<!-- TRAIL START -->
+<aside class="trail" aria-label="How you got here">
+  <blockquote class="trail-from" data-from="index" data-text="course work" hidden>
+    <p class="trail-source">&#8617; from <a href="./">Start</a></p>
+    <p>Whether it be <a href="everyday-twine.html" title="Twine">Twine</a>, <a href="everyday.html" title="Everyday Hypertext">social media</a>, <a class="trail-clicked" href="./">course work</a>, or other ways we navigate the internet, plenty of folks have encountered hypertext in their day-to-day.</p>
+  </blockquote>
+  <blockquote class="trail-from" data-from="literacy-myth" data-text="the institution that hosts it" hidden>
+    <p class="trail-source">&#8617; from <a href="literacy-myth.html">Literacy Myth</a></p>
+    <p>What hypertext does depends on the practice and <a class="trail-clicked" href="literacy-myth.html">the institution that hosts it</a>.</p>
+  </blockquote>
+  <blockquote class="trail-from" data-from="everyday-feed" data-text="chromebook and tablets" hidden>
+    <p class="trail-source">&#8617; from <a href="everyday-feed.html">The Feed</a></p>
+    <p>A lot of that is lost with the gentrification of digital writing spaces vis-a-vis apps and restricted OS as seen in <a class="trail-clicked" href="everyday-feed.html">chromebook and tablets</a>.</p>
+  </blockquote>
+</aside>
+<!-- TRAIL END -->
+<h2>Coursework</h2>
+<p>What hypertext does depends on the practice and the institution that hosts it. Feeds and locked-down devices such as school Chromebooks close it, presenting the path as no one’s choice at all.</p>
+<p>Giddings’ distinction between instrumental and ludic uses also helps answer the <a href="https://en.wikipedia.org/wiki/Screen_time">screen time</a> question. I agree there’s a distinction, but I’m not sure where it falls. I’d argue passive viewing still produces a literate event, since acquisition there is ambient rather than absent, and it gets carried into other play, as Amy’s app does. The sharper line is whether the technology reinforces limits or opens them up. Many of us who came up on <a href="https://en.wikipedia.org/wiki/Myspace">Myspace</a> learned HTML, CSS, and JS because the platform let us see the code and break it, turning an instrumental tool into a ludic one. <a href="https://en.wikipedia.org/wiki/Chromebook">Chromebooks</a>, by contrast, put a tablet’s point-and-click logic inside a laptop’s body, and many students now arrive without foundational computing skills.</p>
+<p>In Prior’s terms, the Chromebook does weave students into institutions, but in Giddings’ terms it reinforces the restrictions of those institutions rather than opening them up, foreclosing the practices that would let students interrogate them or the extractive tech they use daily. Even the backlash against Chromebooks tends to respond with more spatio-temporal limits, such as time caps and bans, rather than asking what kind of use the device allows. Whether screen time counts as play-as-literacy depends less on the screen than on whether its structure is open to the player or hidden from them.</p>
+<h3 class="lw-heading" id="take-a-line">Take a line for a walk</h3>
+<figure class="linewalk" data-page="everyday-coursework" data-config="linewalk-config" data-data="linewalk/data" data-passage=".node > p:not(.branch)"></figure>
 </div>
 </main>
 <footer class="site-footer">
@@ -70,5 +82,6 @@
 </footer>
 <script type="module">import { mountNav } from "./linewalk/src/nav.js"; document.querySelectorAll(".lw-nav").forEach(mountNav);</script>
 <script src="trail.js" defer></script>
+<script type="module">import { mount } from "./linewalk/src/linewalk.js"; document.querySelectorAll("figure.linewalk").forEach(mount);</script>
 </body>
 </html>

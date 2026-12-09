@@ -2,17 +2,14 @@
   "_draft": true,
   "_note": "Placeholder prompts copied from the Haas page until Glenn writes this page's own.",
   "prompts": [
-    "Haas says all writing is digital. What have you made with your hands that no one would call writing?",
-    "What is the oldest link you know: something that sent you from one thing to another?",
-    "Describe a way of remembering that uses neither paper nor a screen.",
-    "Who taught you to read something that wasn't a book?",
-    "Think of a pattern you know how to read, in food, music, a game, a place. What does it tell you?",
-    "Whose genealogy, of a word, a tool, a family, feels too short to you? What's missing?",
-    "Where do your fingers do your thinking?",
-    "What counts as writing where you come from?",
-    "Describe a time you followed a trail of connections and ended up somewhere you didn't expect.",
-    "What is something you know that you could only show, not explain?"
+    "When did a link or a screen not deliver what it promised?"
   ],
   "passageAssoc": {},
-  "undepicted": []
+  "undepicted": [
+    "wampum",
+    "bead",
+    "beads",
+    "node",
+    "nodes"
+  ]
 }
